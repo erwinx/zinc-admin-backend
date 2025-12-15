@@ -1,0 +1,27 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+# Visual Studio HTTP file: 使用用户名/密码获取 OpenIddict token（Resource Owner Password）
+# 在使用前编辑变量值（或在环境中注入）
+@authority = https://localhost:44325
+@clientId = ZincAdmin_App
+@clientSecret = my-client-secret
+@username = admin
+@password = 1q2w3E*
+@scope = openid profile ZincAdmin offline_access
+
+###
+# 获取 Access Token（password grant）
+POST {{authority}}/connect/token
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=password&username={{username}}&password={{password}}&scope={{scope}}&client_id={{clientId}}
+
+### &client_secret={{clientSecret}}
+
+###
+# 使用 refresh_token 刷新 token（示例，先运行上面的请求并复制 refresh_token）
+@refreshToken = <paste-refresh-token-here>
+
+POST {{authority}}/connect/token
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=refresh_token&refresh_token={{refreshToken}}&client_id={{clientId}}&client_secret={{clientSecret}}

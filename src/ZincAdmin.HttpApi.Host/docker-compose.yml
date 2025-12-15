@@ -1,0 +1,17 @@
+version: '3.4'
+
+services:
+  zincadmin:
+    image: zincadmin
+    build: .
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./publish/wwwroot:/app/wwwroot
+      - /root/.acme.sh/*.stepwise.fit_ecc:/https:ro
+    environment:
+      - ASPNETCORE_URLS=https://+:443;http://+:80
+      - Kestrel__Certificates__Default__Path=/https/fullchain.cer
+      - Kestrel__Certificates__Default__KeyPath=/https/*.stepwise.fit.key
+      - ConnectionStrings__Default=Server=204.141.229.178;Database=ZincAdmin;User Id=sa;Password=Zinc@204178;TrustServerCertificate=true

@@ -1,0 +1,13 @@
+{
+  "culture": "en",
+  "texts": {
+    "Permission:ZincTask": "ZincTask",
+    "Permission:Tasks": "Tasks",
+    "Permission:Tasks.Create": "Create",
+    "Permission:Tasks.Update": "Update",
+    "Permission:Tasks.Delete": "Delete",
+    "Permission:Tasks.Import": "Import",
+    "Permission:Tasks.Export": "Export",
+    "Permission:Tasks.Favorite": "Favorite"
+  }
+}

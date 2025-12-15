@@ -1,0 +1,14 @@
+{
+  "packages": {
+    "ZincAdmin.Abp.ZincTask": {
+      "path": "ZincAdmin.Abp.ZincTask/ZincAdmin.Abp.ZincTask.abppkg"
+    },
+    "ZincAdmin.Abp.ZincTask.Tests": {
+      "path": "ZincAdmin.Abp.ZincTask.Tests/ZincAdmin.Abp.ZincTask.Tests.abppkg"
+    },
+    "ZincAdmin.Abp.ZincTask.Contracts": {
+      "path": "ZincAdmin.Abp.ZincTask.Contracts/ZincAdmin.Abp.ZincTask.Contracts.abppkg"
+    }
+  }
+}
+

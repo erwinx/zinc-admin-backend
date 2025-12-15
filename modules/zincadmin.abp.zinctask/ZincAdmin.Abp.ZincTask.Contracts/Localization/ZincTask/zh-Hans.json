@@ -1,0 +1,13 @@
+{
+  "culture": "zh-Hans",
+  "texts": {
+    "Permission:ZincTask": "任务管理",
+    "Permission:Tasks": "任务",
+    "Permission:Tasks.Create": "创建",
+    "Permission:Tasks.Update": "编辑",
+    "Permission:Tasks.Delete": "删除",
+    "Permission:Tasks.Import": "导入",
+    "Permission:Tasks.Export": "导出",
+    "Permission:Tasks.Favorite": "收藏"
+  }
+}

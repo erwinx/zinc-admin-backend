@@ -1,0 +1,13 @@
+﻿{
+  "packages": {
+    "ZincAdmin.Abp.Chat": {
+      "path": "ZincAdmin.Abp.Chat/ZincAdmin.Abp.Chat.abppkg"
+    },
+    "ZincAdmin.Abp.Chat.Tests": {
+      "path": "ZincAdmin.Abp.Chat.Tests/ZincAdmin.Abp.Chat.Tests.abppkg"
+    },
+    "ZincAdmin.Abp.Chat.Contracts": {
+      "path": "ZincAdmin.Abp.Chat.Contracts/ZincAdmin.Abp.Chat.Contracts.abppkg"
+    }
+  }
+}
